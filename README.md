@@ -106,6 +106,14 @@ endmodule
 - Reset made asynchronous with a single vector assignment `q <= {q[1], q[0], feedback}`.
 - Testbench now compares against the expected sequence and runs two full periods (14 clocks) to prove the repetition after 7 clocks.
 
+## Circuit Diagram and Truth Table
+
+### Circuit Diagram of 3-bit LFSR
+<img width="199" height="105" alt="LFSR Circuit" src="https://github.com/user-attachments/assets/bd538de4-dd64-4261-805e-418ba670ac4e" />
+
+### Truth Table
+<img width="426" height="266" alt="Truth Table" src="https://github.com/user-attachments/assets/46fad997-e162-429f-bb57-fb5811507116" />
+
 ## Simulation Output
 ```
 VCD info: dumpfile wave.vcd opened for output.
@@ -131,6 +139,12 @@ tb_lfsr_3bit.v:35: $finish called at 146000 (1ps)
 ```
 
 ## Simulation Waveform
+
+### Simulated waveform
+![Simulated waveform](images/waveform.png)
+
+*Generated from the simulation data in this repository (`wave.vcd`, Icarus Verilog).*
+
 `wave.vcd` is included in this repository (open with DVE / Verdi / GTKWave).
 
 ## Results
